@@ -15,7 +15,7 @@ test avtomatlaşdırma öyrənirəm.
 - Selenium ilə UI avtomatlaşdırma
 
 ## Layihələr
-- Manual testing (hazırlanır)
+- [Manual testing: SauceDemo](https://github.com/username/saucedemo-manual-testing): test plan, checklist, 10 bug report
 - UI automation: Java + Selenium (planda)
 - API testing (planda)
 
